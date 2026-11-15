@@ -10,8 +10,8 @@ Construyo aplicaciones web completas —interfaz, base de datos, autenticación 
 |---|---|---|
 | **[RESER](https://github.com/Franpermoni/reser)** · [reseragend.com](https://reseragend.com) | SaaS de turnos y reservas online para negocios, co-fundado con un socio | React · TypeScript · Supabase · Resend · Cloudflare |
 | **[LEVEL](https://github.com/Franpermoni/level-lavados)** | Sistema de gestión de un lavadero de autos propio, en uso diario | React · TypeScript · Supabase · Recharts · Vercel |
-| **Franklin's Burgers** · [demo](https://franklins-lemon.vercel.app/) | Tienda de pedidos online (MVP) | React · Vite · Tailwind CSS · Supabase |
-| **Evolución** · [demo](https://evolucion-web.vercel.app/) | Sitio institucional (MVP) | Next.js · TypeScript · Tailwind CSS |
+| **[Franklin's Burgers](https://github.com/Franpermoni/franklins-burgers)** · [demo](https://franklins-lemon.vercel.app/) | Tienda de pedidos online con panel de administración (MVP) | React · Vite · Tailwind CSS · Supabase |
+| **[Evolución](https://github.com/Franpermoni/evolucion)** · [demo](https://evolucion-web.vercel.app/) | Sitio institucional (MVP) | Next.js · TypeScript · Tailwind CSS |
 | **[Smash House](https://github.com/Franpermoni/smashhouse)** · **[Ember Burgers](https://github.com/Franpermoni/Emberburgers)** | Landing pages responsivas | HTML · CSS · JavaScript |
 
 ## 🛠️ Tecnologías
