@@ -8,7 +8,7 @@ Construyo aplicaciones web completas —interfaz, base de datos, autenticación 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **[RESER](https://github.com/Franpermoni/reser)** · [reseragend.com](https://reseragend.com) | SaaS de turnos y reservas online para negocios, co-fundado con un socio | React · TypeScript · Supabase · Resend · Cloudflare |
+| **[RESER](https://github.com/Franpermoni/reser)** · [reseragend.com](https://reseragend.com) | SaaS de turnos y reservas online para negocios, co-fundado con un socio. Autor de 59 de sus 94 PRs | React · TypeScript · Supabase · Mercado Pago · Resend · Cloudflare |
 | **[LEVEL](https://github.com/Franpermoni/level-lavados)** | Sistema de gestión de un lavadero de autos propio, en uso diario | React · TypeScript · Supabase · Recharts · Vercel |
 | **[Franklin's Burgers](https://github.com/Franpermoni/franklins-burgers)** · [demo](https://franklins-lemon.vercel.app/) | Tienda de pedidos online con panel de administración (MVP) | React · Vite · Tailwind CSS · Supabase |
 | **[Evolución](https://github.com/Franpermoni/evolucion)** · [demo](https://evolucion-web.vercel.app/) | Sitio institucional (MVP) | Next.js · TypeScript · Tailwind CSS |
